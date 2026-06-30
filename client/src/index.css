@@ -1,0 +1,331 @@
+:root {
+  color: #1d2733;
+  background: #eef2f6;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-synthesis: none;
+  line-height: 1.5;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+button {
+  border: 0;
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+.app-shell {
+  margin: 0 auto;
+  max-width: 1220px;
+  padding: 32px 20px 48px;
+}
+
+.page-heading {
+  align-items: end;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 22px;
+}
+
+.eyebrow {
+  color: #2f6f66;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  margin: 0 0 6px;
+  text-transform: uppercase;
+}
+
+h1,
+h2,
+p {
+  margin-top: 0;
+}
+
+h1 {
+  font-size: clamp(2rem, 4vw, 3.4rem);
+  line-height: 1;
+  margin-bottom: 0;
+}
+
+h2 {
+  color: #243140;
+  font-size: 1.15rem;
+  margin-bottom: 6px;
+}
+
+.content-grid {
+  align-items: start;
+  display: grid;
+  gap: 22px;
+  grid-template-columns: minmax(320px, 410px) 1fr;
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid #dce4ec;
+  border-radius: 8px;
+  box-shadow: 0 16px 38px rgba(35, 49, 64, 0.08);
+}
+
+.form-card,
+.table-card {
+  padding: 22px;
+}
+
+.medicine-form {
+  display: grid;
+  gap: 16px;
+}
+
+.form-heading,
+.table-toolbar {
+  align-items: center;
+  display: flex;
+  gap: 16px;
+  justify-content: space-between;
+}
+
+.table-toolbar {
+  margin-bottom: 18px;
+}
+
+.table-toolbar p {
+  color: #6d7a88;
+  margin-bottom: 0;
+}
+
+.form-row {
+  display: grid;
+  gap: 14px;
+  grid-template-columns: 1fr 1fr;
+}
+
+label {
+  color: #334252;
+  display: grid;
+  font-size: 0.9rem;
+  font-weight: 700;
+  gap: 7px;
+}
+
+input,
+textarea {
+  background: #fbfcfe;
+  border: 1px solid #ccd8e5;
+  border-radius: 6px;
+  color: #1f2b38;
+  outline: none;
+  padding: 11px 12px;
+  transition: border-color 160ms ease, box-shadow 160ms ease;
+  width: 100%;
+}
+
+textarea {
+  resize: vertical;
+}
+
+input:focus,
+textarea:focus {
+  border-color: #2f6f66;
+  box-shadow: 0 0 0 3px rgba(47, 111, 102, 0.15);
+}
+
+.field-error {
+  color: #b42318;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.primary-button,
+.secondary-button,
+.danger-button,
+.link-button {
+  border-radius: 6px;
+  font-weight: 800;
+  min-height: 40px;
+  padding: 10px 14px;
+}
+
+.primary-button {
+  background: #2f6f66;
+  color: #ffffff;
+}
+
+.secondary-button {
+  background: #e8f0f3;
+  color: #22313f;
+}
+
+.danger-button {
+  background: #b42318;
+  color: #ffffff;
+}
+
+.link-button {
+  background: transparent;
+  color: #2f6f66;
+  padding-inline: 0;
+}
+
+.search-box {
+  min-width: min(320px, 100%);
+}
+
+.search-box span {
+  color: #526170;
+  font-size: 0.8rem;
+}
+
+.table-wrap {
+  overflow-x: auto;
+}
+
+.medicine-table {
+  border-collapse: collapse;
+  min-width: 720px;
+  width: 100%;
+}
+
+.medicine-table th,
+.medicine-table td {
+  border-bottom: 1px solid #e3eaf1;
+  padding: 14px 12px;
+  text-align: left;
+  vertical-align: middle;
+}
+
+.medicine-table th {
+  color: #526170;
+  font-size: 0.78rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.medicine-table tbody tr {
+  background: #ffffff;
+}
+
+.medicine-table tbody tr.row-low-stock {
+  background: #fff4cc;
+}
+
+.medicine-table tbody tr.row-expiring {
+  background: #ffd9d6;
+}
+
+.action-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.alert {
+  border-radius: 8px;
+  font-weight: 700;
+  margin-bottom: 18px;
+  padding: 13px 16px;
+}
+
+.alert-success {
+  background: #dff4e8;
+  color: #17663b;
+}
+
+.alert-error {
+  background: #fde4e1;
+  color: #912018;
+}
+
+.state-message {
+  background: #f6f8fa;
+  border: 1px dashed #c9d5e1;
+  border-radius: 8px;
+  color: #526170;
+  font-weight: 700;
+  padding: 34px;
+  text-align: center;
+}
+
+@media (max-width: 920px) {
+  .content-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .app-shell {
+    padding: 24px 14px 36px;
+  }
+
+  .form-row,
+  .form-heading,
+  .table-toolbar {
+    align-items: stretch;
+    grid-template-columns: 1fr;
+  }
+
+  .form-heading,
+  .table-toolbar {
+    display: grid;
+  }
+
+  .medicine-table,
+  .medicine-table thead,
+  .medicine-table tbody,
+  .medicine-table th,
+  .medicine-table td,
+  .medicine-table tr {
+    display: block;
+    min-width: 0;
+  }
+
+  .medicine-table thead {
+    display: none;
+  }
+
+  .medicine-table tr {
+    border: 1px solid #e1e8ef;
+    border-radius: 8px;
+    margin-bottom: 12px;
+    overflow: hidden;
+  }
+
+  .medicine-table td {
+    align-items: center;
+    display: flex;
+    justify-content: space-between;
+    gap: 14px;
+  }
+
+  .medicine-table td::before {
+    color: #526170;
+    content: attr(data-label);
+    font-size: 0.78rem;
+    font-weight: 800;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+
+  .action-group {
+    justify-content: flex-end;
+  }
+}

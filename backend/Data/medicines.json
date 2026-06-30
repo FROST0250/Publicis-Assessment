@@ -1,0 +1,74 @@
+[
+  {
+    "id": "384b367b-f83d-4a69-b5a3-9e57f7aa2801",
+    "fullName": "Paracetamol 500mg Tablets",
+    "notes": "Take after food. Keep away from children.",
+    "expiryDate": "2026-07-18T00:00:00",
+    "quantity": 24,
+    "price": 2.99,
+    "brand": "ABC Care"
+  },
+  {
+    "id": "8e362786-14f7-47fe-8b89-78275577194d",
+    "fullName": "Ibuprofen 200mg Capsules",
+    "notes": "Avoid on an empty stomach.",
+    "expiryDate": "2026-10-12T00:00:00",
+    "quantity": 8,
+    "price": 4.5,
+    "brand": "MediPlus"
+  },
+  {
+    "id": "75427dd4-21bf-46f5-9337-c4536961a6da",
+    "fullName": "Cetirizine 10mg Tablets",
+    "notes": "May cause drowsiness.",
+    "expiryDate": "2027-02-04T00:00:00",
+    "quantity": 45,
+    "price": 3.25,
+    "brand": "AllerFree"
+  },
+  {
+    "id": "6186fc85-687f-4044-828b-499fd9ba0430",
+    "fullName": "Amoxicillin 250mg Capsules",
+    "notes": "Prescription only. Complete the course.",
+    "expiryDate": "2026-07-10T00:00:00",
+    "quantity": 6,
+    "price": 8.75,
+    "brand": "BioHeal"
+  },
+  {
+    "id": "07fffe0c-dbee-4d99-8bd2-83597c7f8476",
+    "fullName": "Vitamin D3 1000 IU Softgels",
+    "notes": "Store in a cool dry place.",
+    "expiryDate": "2027-08-22T00:00:00",
+    "quantity": 60,
+    "price": 6.99,
+    "brand": "NutriLife"
+  },
+  {
+    "id": "490f2ca3-8a30-45d1-98aa-9411569cfcdf",
+    "fullName": "Cough Syrup 100ml",
+    "notes": "Shake well before use.",
+    "expiryDate": "2026-08-01T00:00:00",
+    "quantity": 14,
+    "price": 5.49,
+    "brand": "ReliefMax"
+  },
+  {
+    "id": "35642c42-a9c1-4235-9f09-2df1d3d602d6",
+    "fullName": "Omeprazole 20mg Capsules",
+    "notes": "Take before breakfast.",
+    "expiryDate": "2027-01-17T00:00:00",
+    "quantity": 9,
+    "price": 7.1,
+    "brand": "GastroWell"
+  },
+  {
+    "id": "79f954ad-8106-4c46-a26f-0693af6420a4",
+    "fullName": "Aspirin 75mg Tablets",
+    "notes": "Consult a doctor if taking blood thinners.",
+    "expiryDate": "2026-09-25T00:00:00",
+    "quantity": 35,
+    "price": 2.25,
+    "brand": "HeartSafe"
+  }
+]
